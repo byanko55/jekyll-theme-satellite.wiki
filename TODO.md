@@ -1,0 +1,8 @@
+* Pagination URL query (3☆)
+* Renewal of mobile/tablet view (3☆)
+* Revise the About page (3☆)
+* Dark mode (2☆)
+* Search by post title (2☆)
+* Buy domain (1☆)
+* Change favicon (1☆)
+* Mouse cursor click effect (optional)

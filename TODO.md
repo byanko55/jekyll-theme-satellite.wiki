@@ -3,6 +3,7 @@
 * Revise the About page (3☆)
 * Dark mode (2☆)
 * Search by post title (2☆)
+* Re-design Code copy icon (1☆)
 * Buy domain (1☆)
 * Change favicon (1☆)
 * Mouse cursor click effect (optional)

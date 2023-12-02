@@ -92,7 +92,47 @@
 |Sort nav items by alphabetic order|📗 _Renewal_, (`3☆`)|
 |Pagination|📘 _New feature_, (`3☆`)|
 
-#### Sep 10, 2023
+#### Sep 11, 2023
 ||||
 |---|---|---|
 |~~Helper~~|📘 _New feature_, (`1☆`)|Deprecated since Sep 19, 2023|
+
+#### Sep 8, 2023
+||||
+|---|---|---|
+|~~Adjust media query size~~|📗 _Renewal_, (`2☆`)|Last Update: Nov 21, 2023|
+|Table of Contents (Toc)|📘 _New feature_, (`3☆`)| |
+
+#### Sep 6, 2023
+|||
+|---|---|
+|Post Layout|📘 _New feature_, (`3☆`)|
+|Code block highlighter|📘 _New feature_, (`3☆`)|
+|Sidebar|📘 _New feature_, (`3☆`)|
+
+#### Aug 28, 2023
+|||
+|---|---|
+|Subpage|📘 _New feature_, (`3☆`)|
+
+#### Aug 2, 2023
+|||
+|---|---|
+|Main page UI update|📗 _Renewal_, (`2☆`)|
+
+#### Jul 27, 2023
+||||
+|---|---|---|
+|~~Main page UI update~~|📗 _Renewal_, (`2☆`)|Last Update: Aug 2, 2023|
+
+#### Jul 13, 2023
+|||
+|---|---|
+|header/footer|📘 _New feature_, (`3☆`)|
+
+#### Jul 12, 2023
+|||
+|---|---|
+|Init project|-|
+
+

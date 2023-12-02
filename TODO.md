@@ -16,6 +16,7 @@
 |||
 |---|---|
 |Dark mode|📘 _New feature_, (`2☆`)|
+|Change loading icon|📗 _Renewal_, (`1☆`)|
 
 #### Dec 1, 2023
 |||

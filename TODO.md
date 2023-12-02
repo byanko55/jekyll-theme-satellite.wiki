@@ -63,11 +63,39 @@
 |Sort post by date|📘 _New feature_, (`3☆`)|
 |Adjust Line height|📗 _Renewal_, (`3☆`)|
 
-### Oct 1, 2023
+#### Oct 1, 2023
 ||||
 |---|---|---|
 |~~Navigation~~|📗 _Renewal_, (`2☆`)|Last Update: Nov 26, 2023|
 |Pagination|📗 _Renewal_, (`2☆`)| |
+
+#### Sep 19, 2023
+|||
+|---|---|
+|Remove helper|📗 _Renewal_, (`1☆`)|
+|Fix: Markdown table overflow|📕 _Bug fix_, (`3☆`)|
+
+#### Sep 17, 2023
+|||
+|---|---|
+|Update Tech stack image|📗 _Renewal_, (`1☆`)|
+|Bubble effects on background|📘 _New feature_, (`2☆`)|
+
+#### Sep 15, 2023
+|||
+|---|---|
+|404 page|📘 _New feature_, (`3☆`)|
+
+#### Sep 14, 2023
+|||
+|---|---|
+|Sort nav items by alphabetic order|📗 _Renewal_, (`3☆`)|
+|Pagination|📘 _New feature_, (`3☆`)|
+
+#### Sep 10, 2023
+||||
+|---|---|---|
+|~~Helper~~|📘 _New feature_, (`1☆`)|Deprecated since Sep 19, 2023|
 
 #### Aug 1, 2023
 * 

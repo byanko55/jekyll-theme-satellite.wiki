@@ -67,7 +67,7 @@
 ||||
 |---|---|---|
 |~~Navigation~~|📗 _Renewal_, (`2☆`)|Last Update: Nov 26, 2023|
-|Pagination|📗 _Renewal_, (`2☆`)| |
+|Pagination|📗 _Renewal_, (`2☆`)|-|
 
 #### Sep 19, 2023
 |||
@@ -101,7 +101,7 @@
 ||||
 |---|---|---|
 |~~Adjust media query size~~|📗 _Renewal_, (`2☆`)|Last Update: Nov 21, 2023|
-|Table of Contents (Toc)|📘 _New feature_, (`3☆`)| |
+|Table of Contents (Toc)|📘 _New feature_, (`3☆`)|-|
 
 #### Sep 6, 2023
 |||

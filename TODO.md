@@ -40,5 +40,23 @@
 |Navigation|📗 _Renewal_, (`3☆`)|
 |Canvas background in subpage|📘 _New feature_, (`2☆`)|
 
+#### Nov 21, 2023
+|||
+|---|---|
+|Fix: Adjust media query size|📕 _Bug fix_, (`1☆`)|
+|Post box|📗 _Renewal_, (`3☆`)|
+
+#### Nov 20, 2023
+|||
+|---|---|
+|Fix: Floating footer|📕 _Bug fix_, (`2☆`)|
+
+#### Nov 7, 2023
+|||
+|---|---|
+|Apply link to the post category|📘 _New feature_, (`2☆`)|
+|Post Thumbnail|📗 _Renewal_, (`3☆`)|
+|Toc box|📗 _Renewal_, (`2☆`)|
+
 #### Aug 1, 2023
 * 

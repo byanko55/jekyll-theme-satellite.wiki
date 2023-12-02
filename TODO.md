@@ -96,6 +96,3 @@
 ||||
 |---|---|---|
 |~~Helper~~|📘 _New feature_, (`1☆`)|Deprecated since Sep 19, 2023|
-
-#### Aug 1, 2023
-* 

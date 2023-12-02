@@ -1,4 +1,4 @@
-### TODO
+## TODO
 * Pagination URL query (3☆)
 * Renewal of mobile/tablet view (3☆)
 * Revise the About page (3☆)
@@ -10,24 +10,35 @@
 
 
 ## Update Summary
+> 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
-### 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
 #### Dec 2, 2023
-* Dark mode &nbsp; &nbsp; &nbsp; | 📘 _New feature_, (`2☆`)
-
+|||
+|---|---|
+|Dark mode|📘 _New feature_, (`2☆`)|
 
 #### Dec 1, 2023
-* Site banner - Renewal `(1☆)`
+|||
+|---|---|
+|Site banner|📗 _Renewal_, (`1☆`)|
+|Fix: Pagination not displayed|📕 _Bug fix_, (`3☆`)|
 
 #### Nov 30, 2023
-* Home button - Renewal `(2☆)`
+|||
+|---|---|
+|Home button|📗 _Renewal_, (`2☆`)|
 
 #### Nov 27, 2023
-* Code block clipboard icon `(1☆)`
+|||
+|---|---|
+|Code block clipboard icon|📘 _New feature_, (`1☆`)|
 
 #### Nov 26, 2023
-* Navigation - Renewal `(3☆)`
+|||
+|---|---|
+|Navigation|📗 _Renewal_, (`3☆`)|
+|Canvas background in subpage|📘 _New feature_, (`2☆`)|
 
 #### Aug 1, 2023
 * 

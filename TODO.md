@@ -3,7 +3,6 @@
 * Renewal of mobile/tablet view (3☆)
 * Revise the About page (3☆)
 * Search by post title (2☆)
-* Re-design Code copy icon (1☆)
 * Buy domain (1☆)
 * Change favicon (1☆)
 * Mouse cursor click effect (optional)
@@ -57,6 +56,18 @@
 |Apply link to the post category|📘 _New feature_, (`2☆`)|
 |Post Thumbnail|📗 _Renewal_, (`3☆`)|
 |Toc box|📗 _Renewal_, (`2☆`)|
+
+#### Oct 10, 2023
+|||
+|---|---|
+|Sort post by date|📘 _New feature_, (`3☆`)|
+|Adjust Line height|📗 _Renewal_, (`3☆`)|
+
+### Oct 1, 2023
+||||
+|---|---|---|
+|~~Navigation~~|📗 _Renewal_, (`2☆`)|Last Update: Nov 26, 2023|
+|Pagination|📗 _Renewal_, (`2☆`)| |
 
 #### Aug 1, 2023
 * 

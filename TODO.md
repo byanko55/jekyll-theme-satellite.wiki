@@ -3,6 +3,7 @@
 * Renewal of mobile/tablet view (3☆)
 * Revise the About page (3☆)
 * Search by post title (2☆)
+* Blank post header when thumbnail is not given:default background img (2☆) 
 * Buy domain (1☆)
 * Change favicon (1☆)
 * Mouse cursor click effect (optional)
@@ -11,6 +12,11 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
+
+#### Dec 4, 2023
+|||
+|---|---|
+|Remove Redundant site/page variables|📗 _Renewal_, (`3☆`)|
 
 #### Dec 2, 2023
 |||

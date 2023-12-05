@@ -3,7 +3,6 @@
 * Renewal of mobile/tablet view (3☆)
 * Revise the About page (3☆)
 * Search by post title (2☆)
-* Blank post header when thumbnail is not given:default background img (2☆) 
 * Buy domain (1☆)
 * Change favicon (1☆)
 * Mouse cursor click effect (optional)
@@ -17,6 +16,7 @@
 |||
 |---|---|
 |Remove Redundant site/page variables|📗 _Renewal_, (`3☆`)|
+|Fix: Blank post header when thumbnail is not given|📕 _Bug fix_, (`2☆`)|
 
 #### Dec 2, 2023
 |||

@@ -1,8 +1,6 @@
 ## TODO
 * Pagination URL query (3☆)
-* Renewal of mobile/tablet view (3☆)
 * Revise the About page (3☆)
-* Search by post title (2☆)
 * Buy domain (1☆)
 * Change favicon (1☆)
 * Mouse cursor click effect (optional)
@@ -11,6 +9,17 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
+#### Dec 12, 2023
+|||
+|---|---|
+|Tool buttons in sidebar |📘 _New feature_, (`2☆`)|
+|Dark mode in mobile/tablet view|📗 _Renewal_, (`2☆`)|
+|Resize the inner components of sidebar in mobile/tablet view|📗 _Renewal_, (`3☆`)|
+
+#### Dec 8, 2023
+|||
+|---|---|
+|Search bar|📘 _New feature_, (`2☆`)|
 
 #### Dec 4, 2023
 |||

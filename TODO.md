@@ -1,6 +1,7 @@
 ## TODO
 * Pagination URL query (3☆)
 * Revise the About page (3☆)
+* Change code highlighter default language template (3☆)
 * Buy domain (1☆)
 * Change favicon (1☆)
 * Mouse cursor click effect (optional)
@@ -8,6 +9,15 @@
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
+
+#### Dec 15, 2023
+|||
+|---|---|
+|Fix: Disabled toolbar buttons in desktop mode |📕 _Bug fix_, (`3☆`)|
+|Fix: `None` category is replaced with a wrong thing |📕 _Bug fix_, (`1☆`)|
+|Fix: Dark mode icon becomes defaults when page is refreshed  |📕 _Bug fix_, (`1☆`)|
+|Fix: Pagination prev/next button not working |📕 _Bug fix_, (`3☆`)|
+|Fix: Search results are not refreshed |📕 _Bug fix_, (`3☆`)|
 
 #### Dec 11, 2023
 |||

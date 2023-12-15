@@ -9,7 +9,7 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
-#### Dec 12, 2023
+#### Dec 11, 2023
 |||
 |---|---|
 |Tool buttons in sidebar |📘 _New feature_, (`2☆`)|

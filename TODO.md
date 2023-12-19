@@ -9,6 +9,14 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
+#### Dev 19, 2023
+|||
+|---|---|
+|Highlighter in dark mode |📘 _New feature_, (`2☆`)|
+|Change highlighter theme |📗 _Renewal_, (`2☆`)|
+|Fix: Highlight.js applied plaintext code blocks |📕 _Bug fix_, (`1☆`)|
+
+
 #### Dec 16, 2023
 |||
 |---|---|

@@ -1,8 +1,6 @@
 ## TODO
 * Revise the About page (3☆)
 * Buy domain (2☆)
-* Change favicon (1☆)
-* Mouse cursor click effect (optional)
 
 
 ## Update Summary
@@ -14,6 +12,7 @@
 |Link hover effect |📘 _New feature_, (`1☆`)|
 |Change left sidebar design |📗 _Renewal_, (`2☆`)|
 |Change blank thumbnail image |📗 _Renewal_, (`1☆`)|
+|New homepage favicon |📗 _Renewal_, (`1☆`)|
 
 #### Dev 19, 2023
 |||

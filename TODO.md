@@ -1,6 +1,5 @@
 ## TODO
 * Revise the About page (3☆)
-* Change code highlighter default language template (3☆)
 * Buy domain (2☆)
 * Change favicon (1☆)
 * Mouse cursor click effect (optional)
@@ -8,6 +7,13 @@
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
+
+#### Dev 20, 2023
+|||
+|---|---|
+|Link hover effect |📘 _New feature_, (`1☆`)|
+|Change left sidebar design |📗 _Renewal_, (`2☆`)|
+|Change blank thumbnail image |📗 _Renewal_, (`1☆`)|
 
 #### Dev 19, 2023
 |||

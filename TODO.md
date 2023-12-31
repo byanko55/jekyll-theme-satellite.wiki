@@ -1,6 +1,6 @@
 ## TODO
 * Revise the About page (3☆)
-* Buy domain (2☆)
+* Related post (3☆)
 
 
 ## Update Summary

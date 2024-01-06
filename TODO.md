@@ -6,6 +6,16 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
+#### Jan 7, 2023
+|||
+|---|---|
+|Contact list |📘 _New feature_, (`2☆`)|
+|Change dark mode color palette |📗 _Renewal_, (`2☆`)|
+|Show pagination tree in post |📗 _Renewal_, (`1☆`)|
+|Fix: page description overflow |📕 _Bug fix_, (`1☆`)|
+|Fix: blank area between sidebar and inner-content in mobile view |📕 _Bug fix_, (`1☆`)|
+|Fix: nav not opened according to current path tree |📕 _Bug fix_, (`2☆`)|
+
 #### Dev 20, 2023
 |||
 |---|---|
@@ -33,11 +43,11 @@
 |Fix: Search results are not refreshed |📕 _Bug fix_, (`3☆`)|
 
 #### Dec 11, 2023
-|||
-|---|---|
-|Tool buttons in sidebar |📘 _New feature_, (`2☆`)|
-|Dark mode in mobile/tablet view|📗 _Renewal_, (`2☆`)|
-|Resize the inner components of sidebar in mobile/tablet view|📗 _Renewal_, (`3☆`)|
+||||
+|---|---|---|
+|Tool buttons in sidebar |📘 _New feature_, (`2☆`)|-|
+|~~Dark mode in mobile/tablet view~~|📗 _Renewal_, (`2☆`)|Last Update: Jan 7, 2024|
+|Resize the inner components of sidebar in mobile/tablet view|📗 _Renewal_, (`3☆`)|-|
 
 #### Dec 8, 2023
 |||

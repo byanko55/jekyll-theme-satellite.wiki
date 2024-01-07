@@ -1,5 +1,4 @@
 ## TODO
-* Move copyright to left (1☆)
 * Renewal of thumbnail design (2☆)
 * Count views of each post (3☆)
 * Related post (3☆)

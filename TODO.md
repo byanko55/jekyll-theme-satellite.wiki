@@ -2,6 +2,7 @@
 * Renewal of thumbnail design (2☆)
 * Count views of each post (3☆)
 * Related post (3☆)
+* Giscus Dark mode theme (3☆)
 
 
 ## Update Summary

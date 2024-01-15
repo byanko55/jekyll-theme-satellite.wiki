@@ -1,12 +1,19 @@
 ## TODO
-* Renewal of thumbnail design (2☆)
-* Count views of each post (3☆)
 * Related post (3☆)
-* Giscus Dark mode theme (3☆)
-
+* Comment counter click event (1☆)
+* Move to Top Button (1☆)
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
+
+#### Jan 13, 2023
+|||
+|---|---|
+|Giscus |📘 _New feature_, (`3☆`)|
+|Count comments & hits |📘 _New feature_, (`2☆`)|
+|Connect Goatcounter API |📘 _New feature_, (`3☆`)|
+|Fix: build failed (issue #22) |📕 _Bug fix_, (`3☆`)|
+|Fix: width attribute not applied to sidebar elements |📕 _Bug fix_, (`3☆`)|
 
 #### Jan 7, 2023
 |||

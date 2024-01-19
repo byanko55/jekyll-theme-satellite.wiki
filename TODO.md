@@ -1,7 +1,6 @@
 ## TODO
 * Related post (3☆)
-* Comment counter click event (1☆)
-* Move to Top Button (1☆)
+* Spare space for the Adsense (2☆)
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority

@@ -6,6 +6,16 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
+#### Jan 17, 2023
+|||
+|---|---|
+|Add scroll event on comment counter box |📘 _New feature_, (`1☆`)|
+|Scroll to top button |📘 _New feature_, (`1☆`)|
+|Display "No posts found" |📘 _New feature_, (`1☆`)|
+|Change loading gif |📗 _Renewal_, (`1☆`)|
+|Fix: Bullet point of list element does not appear  |📕 _Bug fix_, (`3☆`)|
+|Fix: Category link not activated |📕 _Bug fix_, (`2☆`)|
+
 #### Jan 13, 2023
 |||
 |---|---|
@@ -70,10 +80,10 @@
 |Fix: Blank post header when thumbnail is not given|📕 _Bug fix_, (`2☆`)|
 
 #### Dec 2, 2023
-|||
-|---|---|
-|Dark mode|📘 _New feature_, (`2☆`)|
-|Change loading icon|📗 _Renewal_, (`1☆`)|
+||||
+|---|---|---|
+|Dark mode|📘 _New feature_, (`2☆`)||
+|~~Change loading icon~~|📗 _Renewal_, (`1☆`)|Last Update: Jan 17, 2024|
 
 #### Dec 1, 2023
 |||
@@ -134,10 +144,10 @@
 |Fix: Markdown table overflow|📕 _Bug fix_, (`3☆`)|
 
 #### Sep 17, 2023
-|||
-|---|---|
-|Update Tech stack image|📗 _Renewal_, (`1☆`)|
-|Bubble effects on background|📘 _New feature_, (`2☆`)|
+||||
+|---|---|---|
+|~~Update Tech stack image~~|📗 _Renewal_, (`1☆`)|Deprecated since Jan 1, 2024|
+|~~Bubble effects on background~~|📘 _New feature_, (`2☆`)|Deprecated since Jan 1, 2024|
 
 #### Sep 15, 2023
 |||
@@ -174,9 +184,9 @@
 |Subpage|📘 _New feature_, (`3☆`)|
 
 #### Aug 2, 2023
-|||
-|---|---|
-|Main page UI update|📗 _Renewal_, (`2☆`)|
+||||
+|---|---|---|
+|~~Main page UI update~~|📗 _Renewal_, (`2☆`)|Deprecated since Jan 1, 2024|
 
 #### Jul 27, 2023
 ||||

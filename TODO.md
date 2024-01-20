@@ -1,11 +1,21 @@
 ## TODO
-* Related post (3☆)
+* Mobile/Tablet UI update (3☆)
 * Spare space for the Adsense (2☆)
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
-#### Jan 17, 2023
+#### Jan 21, 2024
+|||
+|---|---|
+|Related Posts |📘 _New feature_, (`3☆`)|
+|Subject Tags |📘 _New feature_, (`3☆`)|
+|Search bar |📗 _Renewal_, (`1☆`)|
+|Post-info design |📗 _Renewal_, (`2☆`)|
+|Fix: Display posting date as today when date attributes is not given |📕 _Bug fix_, (`2☆`)|
+|Fix: Category entity is classified as a post |📕 _Bug fix_, (`3☆`)|
+
+#### Jan 17, 2024
 |||
 |---|---|
 |Add scroll event on comment counter box |📘 _New feature_, (`1☆`)|
@@ -15,7 +25,7 @@
 |Fix: Bullet point of list element does not appear  |📕 _Bug fix_, (`3☆`)|
 |Fix: Category link not activated |📕 _Bug fix_, (`2☆`)|
 
-#### Jan 13, 2023
+#### Jan 13, 2024
 |||
 |---|---|
 |Giscus |📘 _New feature_, (`3☆`)|
@@ -24,7 +34,7 @@
 |Fix: build failed (issue #22) |📕 _Bug fix_, (`3☆`)|
 |Fix: width attribute not applied to sidebar elements |📕 _Bug fix_, (`3☆`)|
 
-#### Jan 7, 2023
+#### Jan 7, 2024
 |||
 |---|---|
 |Contact list |📘 _New feature_, (`2☆`)|

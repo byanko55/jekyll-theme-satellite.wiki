@@ -1,9 +1,21 @@
 ## TODO
-* Mobile/Tablet UI update (3☆)
 * Spare space for the Adsense (2☆)
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
+
+#### Jan 25, 2024
+|||
+|---|---|
+|Giscus user guide |📘 _New feature_, (`3☆`)|
+|Expose post entity ahead of the category items in search result |📘 _New feature_, (`2☆`)|
+|Update overall stylesheet |📗 _Renewal_, (`3☆`)|
+|Remove magnifying glass icon next to the search input area |📗 _Renewal_, (`1☆`)|
+|Fix: Resolve indentation issues in search & categorization |📕 _Bug fix_, (`1☆`)|
+|Fix: Search result include Home URL |📕 _Bug fix_, (`1☆`)|
+|Fix: Top arrow button is not displayed |📕 _Bug fix_, (`1☆`)|
+|Fix: Posting date is not displayed |📕 _Bug fix_, (`2☆`)|
+|Fix: Wrong format for Goatcounter user code |📕 _Bug fix_, (`3☆`)|
 
 #### Jan 21, 2024
 |||

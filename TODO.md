@@ -4,6 +4,27 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
+#### Feb 2, 2024
+|||
+|---|---|
+|License |📘 _New feature_, (`1☆`)|
+|Lazy image loading |📘 _New feature_, (`1☆`)|
+|Slide out animation for toc-list |📘 _New feature_, (`1☆`)|
+|Specify profile image path in `_config.yml` |📘 _New feature_, (`1☆`)|
+|Font Face Observer |📘 _New feature_, (`3☆`)|
+|Unify the fonts of elements |📗 _Renewal_, (`1☆`)|
+|Renewal in layout structure |📗 _Renewal_, (`3☆`)|
+|Fix: _Not found_ image is too big |📕 _Bug fix_, (`1☆`)|
+|Fix: Theme change button not toggled |📕 _Bug fix_, (`2☆`)|
+
+#### Jan 28, 2024
+|||
+|---|---|
+|Many plugins (_jekyll-seo_ & _jekyll-sitemap_ & _google analytics_) |📘 _New feature_, (`2☆`)|
+|Load custom fonts locally |📗 _Renewal_, (`1☆`)|
+|Disable canvas in mobile/tablet view |📗 _Renewal_, (`2☆`)|
+|Change format of font-awesome icon to `svg` |📗 _Renewal_, (`3☆`)|
+
 #### Jan 25, 2024
 |||
 |---|---|

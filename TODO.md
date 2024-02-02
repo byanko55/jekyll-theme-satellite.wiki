@@ -1,5 +1,9 @@
 ## TODO
 * Spare space for the Adsense (2☆)
+* README (3☆)
+* Contribution Guide (2☆)
+* Customizing Guide (3☆)
+* Posting Guide (3☆)
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority

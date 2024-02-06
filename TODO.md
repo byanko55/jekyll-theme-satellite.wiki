@@ -6,7 +6,7 @@
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
 
-#### Feb 5, 2024 (~ v1.1.2)
+#### Feb 5, 2024 (v1.1.2)
 |||
 |---|---|
 |README & Guide documents |📘 _New feature_, (`3☆`)|
@@ -16,7 +16,7 @@
 |Fix: Build failure under Jekyll < 4.0 |📕 _Bug fix_, (`3☆`)|
 |Fix: Book-marked post entity is not displayed on Category/Subcategory |📕 _Bug fix_, (`3☆`)|
 
-#### Feb 2, 2024 (~ v1.1.0)
+#### Feb 2, 2024 (v1.1.0)
 |||
 |---|---|
 |License |📘 _New feature_, (`1☆`)|

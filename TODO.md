@@ -1,12 +1,20 @@
 ## TODO
 * Spare space for the Adsense (2☆)
-* README (3☆)
-* Contribution Guide (2☆)
-* Customizing Guide (3☆)
-* Posting Guide (3☆)
+* Unwanted Indent from the 2nd line of Related post box (2☆)
+* Tags are overlapped vertically (2☆)
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority
+
+#### Feb 5, 2024
+|||
+|---|---|
+|README & Guide documents |📘 _New feature_, (`3☆`)|
+|Fix: Unused logs |📕 _Bug fix_, (`1☆`)|
+|Fix: Overlapped nav contents |📕 _Bug fix_, (`2☆`)|
+|Fix: Category name is not shown properly |📕 _Bug fix_, (`2☆`)|
+|Fix: Build failure under Jekyll < 4.0 |📕 _Bug fix_, (`3☆`)|
+|Fix: Book-marked post entity is not displayed on Category/Subcategory |📕 _Bug fix_, (`3☆`)|
 
 #### Feb 2, 2024
 |||

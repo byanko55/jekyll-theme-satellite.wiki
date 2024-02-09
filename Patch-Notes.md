@@ -2,6 +2,7 @@
 * Spare space for the Adsense (2☆)
 * Unwanted Indent from the 2nd line of Related post box (2☆)
 * Tags are overlapped vertically (2☆)
+* Site title is shown as `Index` (2☆)
 
 ## Update Summary
 > 📘: **New feature**, &nbsp; &nbsp; 📕: **Bug fix**, &nbsp; &nbsp; 📗: **Renewal**, &nbsp; &nbsp;  `1☆`~`3☆`: priority

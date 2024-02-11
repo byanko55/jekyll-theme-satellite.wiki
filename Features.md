@@ -1,4 +1,3 @@
-# Features
 * Comment System using giscus
 * Copy contents of Code Block
 * Dark/Light Theme
